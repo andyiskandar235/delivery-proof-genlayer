@@ -1,4 +1,5 @@
-# v0.1.0
+# { "Depends": "py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6" }
+
 """DeliveryProof — AI-verified proof of delivery for online sellers on GenLayer.
 
 A seller records an order (what was sold, to whom, where it must arrive).

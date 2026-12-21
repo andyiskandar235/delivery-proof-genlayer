@@ -37,3 +37,10 @@ Design notes:
 python3 tests/simulate.py
 ```
 Exercises confirm / DELIVERED / NOT_DELIVERED / UNCLEAR / fallback paths.
+
+## Deployment (Studionet, chain 61999)
+
+- Contract: `0x20A1bdD5D1dF80e39f741940a108Ef984eaa1825`
+- Explorer: https://explorer-studio.genlayer.com/address/0x20A1bdD5D1dF80e39f741940a108Ef984eaa1825
+- Deploy tx: https://explorer-studio.genlayer.com/tx/0x5b078dc2957489ff6a7f9812d8d795bc631ba375bd0549c8f8d4975635a2321b
+- Source: `contracts/delivery_proof.py` in this repository (matching revision).
